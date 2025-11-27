@@ -1,0 +1,112 @@
+:root {
+  /* Cores principais */
+  --primaryColor: #98c2d3;
+  --secondaryColor: #151515;
+  --mainTxtColor: #ffffff;
+  --heroContentSpanColor: #69787e;
+  --btnTxtColor: #ffffff;
+  --socialIconColor: #69787e;
+
+  /* Cores adicionais */
+  --bg-color: #e6f1f5;
+  --box-color: #ffffff;
+  --text-color: #333;
+  --input-border: #c9d6dd;
+  --input-focus: #007bff;
+}
+
+body {
+  font-family: 'Poppins', Arial, sans-serif;
+  background: linear-gradient(135deg, var(--primaryColor), #7eaec0);
+  padding: 40px 0;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.login-page {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.login-container {
+  background: var(--box-color);
+  color: var(--text-color);
+  padding: 2.8rem 2.3rem;
+  border-radius: 16px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.18);
+  max-width: 420px;
+  width: 100%;
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+.login {
+  text-align: center;
+  margin: 0 0 0 50px;
+  font-size: 1.8rem;
+  color: var(--secondaryColor);
+}
+
+.input-group {
+  margin-bottom: 1.7rem;
+  width: 100%;
+}
+
+.input-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid var(--input-border);
+  border-radius: 10px;
+  background: #f8fcff;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.input-group input:focus {
+  border-color: var(--input-focus);
+  box-shadow: 0 0 6px rgba(0, 123, 255, 0.3);
+  outline: none;
+}
+
+button {
+  width: 50%;
+  background: #007bff;
+  color: var(--btnTxtColor);
+  padding: 0.5rem;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.1s ease;
+  margin: 15px 0 0 75px;
+}
+
+button:hover {
+  background: #0064cc;
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
